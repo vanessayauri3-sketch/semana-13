@@ -1,0 +1,86 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: #005BBB;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}
+
+header {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+}
+
+.logo {
+    width: 45px;
+}
+
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffeded;
+}
+
+.contenido {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 70px 40px;
+    position: relative;
+}
+
+.texto {
+    width: 45%;
+}
+
+.texto h1 {
+    font-size: 50px;
+    font-weight: 900;
+    margin-bottom: 15px;
+}
+
+.texto p {
+    width: 80%;
+    line-height: 1.5;
+}
+
+.lata {
+    width: 100px;
+    margin-left: 60px;
+}
+
+.social {
+    position: absolute;
+    right: 40px;
+    top: 40%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.social i {
+    font-size: 20px;
+    color: white;
+}
+
+.mini-latas {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding-bottom: 60px;
+}
+
+.mini-latas img {
+    width: 60px;
+}
+
+
